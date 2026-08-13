@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JOM CUTI — Malaysia, Your Way</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="bar">
+    <a href="#hero" class="logo">JOM<span class="dot">•</span>CUTI</a>
+    <ul class="nav-links">
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#map">Map</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#booking">Contact</a></li>
+    </ul>
+    <a href="#booking" class="btn btn-primary nav-cta">Plan My Trip</a>
+    <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+  <div id="mobileMenu">
+    <a href="#destinations">Destinations</a>
+    <a href="#map">Map</a>
+    <a href="#packages">Packages</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#booking">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow" id="heroEyebrow"></span>
+      <h1 class="hero-title" id="heroTitle"></h1>
+      <p class="hero-text" id="heroText"></p>
+      <div class="hero-actions">
+        <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+        <a href="#packages" class="btn btn-outline">View Packages</a>
+      </div>
+      <div class="hero-stats" id="heroStats"></div>
+    </div>
+    <div class="hero-visual" id="heroVisual" aria-hidden="true"></div>
+  </div>
+  <div class="wave">
+    <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+      <path d="M0,64 C240,110 480,10 720,50 C960,90 1200,20 1440,60 L1440,110 L0,110 Z" fill="#FFFFFF"></path>
+      <path d="M0,80 C240,40 480,100 720,70 C960,45 1200,95 1440,75 L1440,110 L0,110 Z" fill="#0EA5A0" opacity="0.15"></path>
+    </svg>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section id="destinations">
+  <div class="wrap">
+    <div class="reveal center" style="max-width:620px;">
+      <span class="eyebrow">📍 Popular Spots</span>
+      <h2 class="section-title">Where to next?</h2>
+      <p class="section-sub center">Six of Malaysia's most-loved holiday destinations, picked by travelers who keep coming back.</p>
+    </div>
+    <div class="dest-grid" id="destGrid"></div>
+  </div>
+</section>
+
+<!-- ADVERTISEMENT (auto-hides if disabled in js/content.js) -->
+<section id="adBanner"></section>
+
+<!-- MAP -->
+<section id="map">
+  <div class="wrap">
+    <div class="reveal" style="max-width:620px;">
+      <span class="eyebrow">🗺️ Find Your Way</span>
+      <h2 class="section-title">See it on the map</h2>
+      <p class="section-sub">Tap a destination to see exactly where it is before you book.</p>
+    </div>
+    <div class="reveal">
+      <div class="map-chip-row" id="mapChipRow"></div>
+      <div class="map-frame-wrap">
+        <iframe id="mapFrame" src="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Destination map"></iframe>
+      </div>
+      <div class="map-caption">
+        <p id="mapCaptionText"></p>
+        <a id="mapDirectionsLink" href="#" target="_blank" rel="noopener">Get Directions →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages">
+  <div class="wrap">
+    <div class="reveal center" style="max-width:620px;">
+      <span class="eyebrow">🎒 Holiday Packages</span>
+      <h2 class="section-title">Trips, all planned out</h2>
+      <p class="section-sub center">Flights, stays, and activities bundled together — just pick your dates.</p>
+    </div>
+    <div class="pkg-grid" id="pkgGrid"></div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="wrap">
+    <div class="reveal center" style="max-width:620px;">
+      <span class="eyebrow">✨ Why Jom Cuti</span>
+      <h2 class="section-title">Planned like a friend would</h2>
+      <p class="section-sub center">No confusing bookings or hidden fees — just a trip that's ready to go.</p>
+    </div>
+    <div class="why-grid" id="whyGrid"></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="wrap">
+    <div class="reveal center" style="max-width:620px;">
+      <span class="eyebrow">💬 Traveler Stories</span>
+      <h2 class="section-title">Loved by fellow explorers</h2>
+    </div>
+    <div class="test-grid" id="testGrid"></div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <div class="wrap">
+    <div class="reveal center" style="max-width:620px;">
+      <span class="eyebrow" style="background:rgba(255,201,77,0.15); color:var(--gold);">📩 Plan My Trip</span>
+      <h2 class="section-title" style="color:#fff;">Tell us where you're dreaming of</h2>
+      <p class="section-sub center">Fill this in and we'll reach out on WhatsApp with a plan and price.</p>
+    </div>
+    <div class="booking-grid">
+      <div class="booking-info reveal">
+        <div class="info-card"><div class="info-icon">💬</div><div><span>WhatsApp</span><p class="js-whatsapp-display"></p></div></div>
+        <div class="info-card"><div class="info-icon">✉️</div><div><span>Email</span><p class="js-email-display"></p></div></div>
+        <div class="info-card"><div class="info-icon">🕐</div><div><span>Reply time</span><p>Usually within a few hours</p></div></div>
+      </div>
+      <form id="bookingForm" class="reveal">
+        <div class="form-row">
+          <div><label for="fullName">Full Name</label><input type="text" id="fullName" required placeholder="e.g. Nurul Ain"></div>
+          <div><label for="paxCount">Number of Travelers</label><input type="number" id="paxCount" min="1" required placeholder="e.g. 2"></div>
+        </div>
+        <div class="form-row">
+          <div><label for="destInterest">Destination</label>
+            <select id="destInterest" required></select>
+          </div>
+          <div></div>
+        </div>
+        <div class="form-row" data-field="dates">
+          <div><label for="departDate">Departure Date</label><input type="date" id="departDate" required></div>
+          <div><label for="returnDate">Return Date</label><input type="date" id="returnDate" required></div>
+        </div>
+        <p id="nightsNote" class="dates-note"></p>
+        <div><label for="contactNum">WhatsApp Number</label><input type="tel" id="contactNum" required placeholder="e.g. 012-3456789"></div>
+        <button type="submit" class="btn btn-primary btn-block">Send via WhatsApp</button>
+        <p id="formMsg"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">JOM<span style="color:var(--hibiscus);">•</span>CUTI</div>
+      <p style="font-size:13.5px; max-width:280px; line-height:1.6;">Helping Malaysians (and visitors) find their next favorite holiday spot, one trip at a time.</p>
+      <div class="social-row">
+        <a href="#" id="igLink" aria-label="Instagram">📷</a>
+        <a href="#" id="fbLink" aria-label="Facebook">📘</a>
+        <a href="#" class="js-whatsapp-link" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+      </div>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <div class="foot-links">
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Packages</a>
+        <a href="#testimonials">Reviews</a>
+      </div>
+    </div>
+    <div>
+      <h4>Get in Touch</h4>
+      <div class="foot-links">
+        <a href="#" class="js-email-link js-email-display"></a>
+        <a href="#" class="js-whatsapp-link js-whatsapp-display"></a>
+      </div>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 <span class="js-business-name"></span> Travel & Tours. Malaysia, your way.</p>
+</footer>
+
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
